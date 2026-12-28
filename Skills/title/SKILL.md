@@ -1,35 +1,58 @@
 ---
 name: title
-description: "قالب مهارت عنوان برای نگارش مقاله؛ دستورهای اختصاصی پس از دریافت شرح این بخش تکمیل می‌شوند."
+description: "Draft or revise a research paper title from its question, design, findings, and scope. Use when a title is vague, omits the study focus, or makes claims that the evidence cannot support."
 ---
 
-# مهارت ۰۱ — عنوان
+# Research Paper Title
 
-وضعیت: قالب اولیه؛ دستورهای این مهارت هنوز تکمیل نشده‌اند.
+Produce an informative title that gives readers an accurate first impression of the study. Treat the title as a compressed account of the research, with a clear boundary around what was actually investigated.
 
-## هدف و زمان استفاده
+## Inputs
 
-[این مهارت کدام بخش مقاله را می‌نویسد و برای چه درخواستی باید استفاده شود؟]
+Obtain the research question or objective, study design, main variables or artifact, and population, dataset, or application context. Use the completed abstract and principal findings when available. For revision, also obtain the current title.
 
-## ورودی‌های لازم
+Accept any venue requirements, audience, length limit, or required terminology as additional constraints. If information needed to judge a claim is missing, ask for that information before endorsing the claim.
 
-[اطلاعات و شواهد مورد نیاز، قالب دریافت آن‌ها و نحوهٔ برخورد با ورودی ناقص را مشخص کنید.]
+## Procedure
 
-## خروجی مورد انتظار
+1. **Identify the central message.** Read the abstract or study description and extract three to seven salient terms. Distinguish the research objective from the method used to pursue it. A model or framework is an output; the problem it addresses is the objective.
 
-[نوع متن، ساختار، حدود طول، زبان و شیوهٔ ارجاع‌دهی را متناسب با شرح همین بخش مشخص کنید.]
+2. **Map four components.**
+   - **A - Product or focus:** the artifact, investigated relationship, or phenomenon.
+   - **B - Objective:** the problem addressed or question investigated.
+   - **C - Method or distinguishing feature:** the approach that makes the study identifiable.
+   - **D - Context:** the domain, population, dataset, or setting that bounds the claim.
 
-## دستور اجرای مهارت
+   An observational study may investigate a relationship without producing an artifact. Do not invent a product to fill component A.
 
-[مراحل قابل اجرا برای تولید متن از ورودی‌ها را بر اساس شرح همین بخش بنویسید.]
+3. **Check the strength of the wording.** Compare every claim in the current title with the design and findings. An association alone does not establish that one variable causes another. Identify the exact causal phrase and explain the mismatch. Use relationship or association wording when that is all the evidence supports. Do not add a direction, effect size, improvement, or statistical significance absent from the findings.
 
-## معیارهای سنجش کیفیت
+4. **Compose a precise candidate.** Combine the components in a natural order. A useful starting pattern is "A for B using C in D," but rewrite it for readability. Include the most informative components rather than mechanically forcing all four into the final title.
 
-[معیارهای قابل بررسی و شرط پذیرش خروجی را مشخص کنید.]
+5. **Shorten without widening the claim.** Preserve the central artifact or investigated focus. Retain the context whenever removing it would imply a broader population or application. Replace vague labels such as "a new approach" with the actual contribution. Use "improved" or similar comparative wording only when the comparison is supported.
 
-## نمونهٔ آزمون
+6. **Check alignment and discoverability.** Ensure that the title, abstract, and study description express the same objective and scope. Prefer recognizable technical terms to unexplained abbreviations. Apply the venue's title conventions and remove unnecessary introductory wording.
 
-- [ورودی مستقل آزمون](tests/input-01.md)
-- [طرح آزمون و معیارهای داوری](tests/test-01.md)
-- [خروجی اجرای آزمون](outputs/run-01.md)
-- [ارزیابی خروجی](outputs/review-01.md)
+## Missing information
+
+If the design or scope is unclear, request the specific study details needed to assess the title. A neutral provisional title may be offered when the focus is known, but identify which unresolved detail prevents finalization. Do not present an unsupported claim as a finished title.
+
+## Deliverable
+
+Provide:
+
+- One recommended title.
+- A brief explanation of the focus, method, and scope it preserves.
+- For a revision, the problematic wording and the reason for changing it.
+- Any question that must be answered before the title can be finalized.
+
+Add alternatives only when they express a meaningful choice of emphasis or the user requests them.
+
+## Quality checks
+
+Accept the title when its central terms are supported by the study, its claim strength matches the design, and its scope matches the evidence. It should communicate the research focus without relying on the abstract to correct an overstatement. Check that shortening has not removed an essential limitation and that the venue's requirements are met.
+
+## Trial files
+
+- [Prepared input](tests/input-01.md)
+- [Test procedure and assessment criteria](tests/test-01.md)
