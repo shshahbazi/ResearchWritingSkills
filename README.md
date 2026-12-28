@@ -1,61 +1,93 @@
 # ResearchWritingSkills
 
-فضای کار تکلیف مقاله‌نویسی درس روش تحقیق — دی ۱۴۰۵.
+تکلیف مقاله‌نویسی درس روش تحقیق — دی ۱۴۰۵.
 
-در این مرحله فقط ساختار ۹ تحویل و قالب فایل‌ها آماده شده است. عنوان بخش‌ها، محتوای مهارت‌ها و آزمون‌های واقعی پس از دریافت شرح هر بخش تکمیل می‌شوند. شمارهٔ پوشه‌ها شناسهٔ تحویل است و فعلاً به بخش مشخصی از مقاله اشاره نمی‌کند.
+برای هر بخش مقاله یک پوشه در نظر گرفته شده است. هر پوشه شامل متن مهارت، آزمون پیشنهادی استاد، شواهد و محل ثبت نتیجه است. موضوع و محدودهٔ کار در [RESEARCH.md](RESEARCH.md) آمده است.
 
-## فهرست ۹ تحویل
+متن مهارت‌ها هنوز تکمیل نشده است و آزمون‌ها پس از تکمیل آن‌ها انجام می‌شوند.
 
-| تحویل | عنوان مهارت | فایل مهارت | نمونهٔ آزمون | فایل تحویل  |
+## فهرست تحویل‌ها
+
+| تحویل | مهارت | آزمون | شواهد همان آزمون | لینک GitHub برای متن برخط |
 | --- | --- | --- | --- | --- |
-| ۰۱ | تعیین نشده | [مهارت](assignments/assignment-01/SKILL.md) | [آزمون](assignments/assignment-01/tests/test-01.md) | [متن تحویل](assignments/assignment-01/SUBMISSION.md) |
-| ۰۲ | تعیین نشده | [مهارت](assignments/assignment-02/SKILL.md) | [آزمون](assignments/assignment-02/tests/test-01.md) | [متن تحویل](assignments/assignment-02/SUBMISSION.md) |
-| ۰۳ | تعیین نشده | [مهارت](assignments/assignment-03/SKILL.md) | [آزمون](assignments/assignment-03/tests/test-01.md) | [متن تحویل](assignments/assignment-03/SUBMISSION.md) |
-| ۰۴ | تعیین نشده | [مهارت](assignments/assignment-04/SKILL.md) | [آزمون](assignments/assignment-04/tests/test-01.md) | [متن تحویل](assignments/assignment-04/SUBMISSION.md) |
-| ۰۵ | تعیین نشده | [مهارت](assignments/assignment-05/SKILL.md) | [آزمون](assignments/assignment-05/tests/test-01.md) | [متن تحویل](assignments/assignment-05/SUBMISSION.md) |
-| ۰۶ | تعیین نشده | [مهارت](assignments/assignment-06/SKILL.md) | [آزمون](assignments/assignment-06/tests/test-01.md) | [متن تحویل](assignments/assignment-06/SUBMISSION.md) |
-| ۰۷ | تعیین نشده | [مهارت](assignments/assignment-07/SKILL.md) | [آزمون](assignments/assignment-07/tests/test-01.md) | [متن تحویل](assignments/assignment-07/SUBMISSION.md) |
-| ۰۸ | تعیین نشده | [مهارت](assignments/assignment-08/SKILL.md) | [آزمون](assignments/assignment-08/tests/test-01.md) | [متن تحویل](assignments/assignment-08/SUBMISSION.md) |
-| ۰۹ | تعیین نشده | [مهارت](assignments/assignment-09/SKILL.md) | [آزمون](assignments/assignment-09/tests/test-01.md) | [متن تحویل](assignments/assignment-09/SUBMISSION.md) |
+| ۰۱ | [عنوان](Skills/title/SKILL.md) | [طرح آزمون](Skills/title/tests/test-01.md) | [شواهد](Skills/title/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/title) |
+| ۰۲ | [کلیدواژه‌ها](Skills/keywords/SKILL.md) | [طرح آزمون](Skills/keywords/tests/test-01.md) | [شواهد](Skills/keywords/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/keywords) |
+| ۰۳ | [چکیده](Skills/abstract/SKILL.md) | [طرح آزمون](Skills/abstract/tests/test-01.md) | [شواهد](Skills/abstract/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/abstract) |
+| ۰۴ | [مقدمه](Skills/introduction/SKILL.md) | [طرح آزمون](Skills/introduction/tests/test-01.md) | [شواهد](Skills/introduction/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/introduction) |
+| ۰۵ | [مرور ادبیات](Skills/literature-review/SKILL.md) | [طرح آزمون](Skills/literature-review/tests/test-01.md) | [شواهد](Skills/literature-review/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/literature-review) |
+| ۰۶ | [روش پژوهش و متدولوژی](Skills/research-methodology/SKILL.md) | [طرح آزمون](Skills/research-methodology/tests/test-01.md) | [شواهد](Skills/research-methodology/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/research-methodology) |
+| ۰۷ | [نتایج](Skills/results/SKILL.md) | [طرح آزمون](Skills/results/tests/test-01.md) | [شواهد](Skills/results/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/results) |
+| ۰۸ | [جمع‌بندی و نتیجه‌گیری](Skills/conclusion/SKILL.md) | [طرح آزمون](Skills/conclusion/tests/test-01.md) | [شواهد](Skills/conclusion/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/conclusion) |
+| ۰۹ | [ضمائم](Skills/appendices/SKILL.md) | [طرح آزمون](Skills/appendices/tests/test-01.md) | [شواهد](Skills/appendices/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/appendices) |
 
-## ساختار پوشه‌ها
+## ساختار
 
 ```text
 ResearchWritingSkills/
 ├── README.md
-├── shared/
-│   ├── RESEARCH.md
-│   └── SOURCES.md
-└── assignments/
-    ├── assignment-01/
+├── RESEARCH.md
+├── references/
+│   ├── S01-liu-2023-evalplus.pdf
+│   └── S02-austin-2021-program-synthesis-v1.pdf
+└── Skills/
+    ├── title/
     │   ├── SKILL.md
-    │   ├── SUBMISSION.md
     │   ├── tests/
-    │   │   └── test-01.md
+    │   │   ├── test-01.md
+    │   │   ├── input-01.md
+    │   │   └── evidence.md
     │   └── outputs/
     │       ├── run-01.md
     │       └── review-01.md
-    ├── assignment-02/     (ساختار مشابه)
-    ├── assignment-03/     (ساختار مشابه)
-    ├── assignment-04/     (ساختار مشابه)
-    ├── assignment-05/     (ساختار مشابه)
-    ├── assignment-06/     (ساختار مشابه)
-    ├── assignment-07/     (ساختار مشابه)
-    ├── assignment-08/     (ساختار مشابه)
-    └── assignment-09/     (ساختار مشابه)
+    ├── keywords/
+    ├── abstract/
+    ├── introduction/
+    ├── literature-review/
+    ├── research-methodology/
+    ├── results/
+    ├── conclusion/
+    └── appendices/
 ```
 
-## نقش فایل‌ها
+همهٔ پوشه‌های مهارت‌ها ساختار یکسانی دارند.
 
-| فایل | کاربرد |
+| فایل در هر مهارت | کاربرد |
 | --- | --- |
-| [shared/RESEARCH.md](shared/RESEARCH.md) | موضوع، پرسش و محدودهٔ مشترک پژوهش |
-| [shared/SOURCES.md](shared/SOURCES.md) | فهرست شواهد قابل استناد با شناسه و محل دقیق شاهد |
-| `SKILL.md` در هر تحویل | هدف مهارت، ورودی‌ها، خروجی، دستور اجرا و معیارهای کیفیت |
-| `tests/test-01.md` | ورودی و درخواست مشخص آزمون، همراه با انتظارهای پیش از اجرا |
-| `outputs/run-01.md` | متن واقعی حاصل از اجرای مهارت و مشخصات همان اجرا |
-| `outputs/review-01.md` | ارزیابی همان خروجی بر اساس معیارهای مهارت و آزمون |
-| `SUBMISSION.md` | لینک مستقیم GitHub در سطر اول و فهرست پیوست‌های همان تحویل |
+| `SKILL.md` | هدف، ورودی‌ها، خروجی، دستور اجرا و معیارهای کیفیت مهارت |
+| `tests/test-01.md` | شرح آزمون استاد و ملاک‌های بررسی نتیجه |
+| `tests/input-01.md` | متن و اطلاعاتی که برای آزمون استفاده می‌شود |
+| `tests/evidence.md` | مثال، داده یا منبع مورد نیاز همان آزمون |
+| `outputs/run-01.md` | نتیجهٔ اجرای آزمون |
+| `outputs/review-01.md` | بررسی نتیجه و اصلاحات لازم |
 
-همهٔ فایل‌ها Markdown و قابل ویرایش با ویرایشگر متن هستند. عبارت‌های داخل کروشه، مانند «[عنوان مهارت]»، جای تکمیل دارند. لینک‌های Markdown بخشی از ناوبری فایل‌ها هستند.
+شواهد هر آزمون در پوشهٔ همان مهارت قرار دارد. فایل PDF دو مقاله در پوشهٔ `references/` است.
+
+## منابع اصلیِ موجود در مخزن
+
+| شناسه | منبع و نسخه | فایل محلی | نشانی اصلی |
+| --- | --- | --- | --- |
+| S01 | Liu, J.; Xia, C. S.; Wang, Y.; Zhang, L. (2023). *Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation*. NeurIPS 2023. | [PDF کنفرانس](references/S01-liu-2023-evalplus.pdf) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2023/file/43e9d647ccd3e4b7b5baab53f0368686-Paper-Conference.pdf) |
+| S02 | Austin et al. (2021). *Program Synthesis with Large Language Models*. arXiv:2108.07732، نسخهٔ v1. | [PDF نسخهٔ v1](references/S02-austin-2021-program-synthesis-v1.pdf) | [arXiv](https://arxiv.org/pdf/2108.07732v1) |
+
+شمارهٔ صفحه‌های ذکرشده در شواهد، مربوط به همین نسخه‌هاست.
+
+## تکمیل و اجرای آزمون
+
+۱. متن مهارت را در `SKILL.md` بنویسید.
+
+۲. مهارت را با اطلاعات `tests/input-01.md` امتحان کنید. در بعضی آزمون‌ها، اطلاعاتی عمداً حذف شده است؛ فایل شواهد برای بررسی نتیجه نگه داشته می‌شود و به ورودی آزمون اضافه نمی‌شود.
+
+۳. نتیجه را بدون ویرایش در `outputs/run-01.md` ثبت کنید.
+
+۴. نتیجه را با شرح آزمون و شواهد مقایسه کنید و بررسی خود را در `outputs/review-01.md` بنویسید.
+
+برای اجرای دوباره، فایل‌های `run-02.md` و `review-02.md` را اضافه کنید تا نتیجهٔ قبلی باقی بماند.
+
+## تحویل در سامانه
+
+۹ تحویل جداگانه داریم. برای هر تحویل، لینک مستقیم GitHub همان پوشه را از جدول بالا در سطر اول «متن برخط» قرار دهید.
+
+فایل قابل ویرایش مهارت و نمونهٔ آزمون را پیوست کنید. ورودی، شواهد، نتیجه و ارزیابی را همراه نمونه بگذارید تا روند آزمون روشن باشد.
+
+پیش از ثبت نهایی، فایل‌ها را در شاخهٔ `main` بارگذاری و باز شدن لینک و دسترسی مدرس را بررسی کنید. اگر آدرس مخزن یا شاخه تغییر کرد، لینک‌های جدول را به‌روز کنید.
 
