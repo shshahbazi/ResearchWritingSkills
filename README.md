@@ -22,6 +22,12 @@
 
 [مهارت اصلی نگارش و بازبینی مقاله](Skills/research-paper/SKILL.md) هر ۹ مهارت را با ورودی مشترک به کار می‌گیرد و سازگاری بخش‌های مقاله را بررسی می‌کند. [آزمون نگارش](Skills/research-paper/tests/test-01.md) مسیر ساخت یک مقالهٔ نمونه و [آزمون حذف یافته](Skills/research-paper/tests/test-02.md) تغییر بخش‌های وابسته پس از حذف یک یافته را بررسی می‌کنند.
 
+فایل‌های همراه تحویل:
+
+- [راهنمای اجرا](Skills/research-paper/RUN-GUIDE.md)
+- [ورودی نمونه](Skills/research-paper/tests/input-01.md) و [شواهد آن](Skills/research-paper/tests/evidence.md)
+- [گزارش کوتاه اجرای آزمایشی](Skills/research-paper/TRIAL-REPORT.md)
+
 ## ساختار
 
 ```text
