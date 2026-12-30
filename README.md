@@ -18,6 +18,10 @@
 | ۰۸ | [جمع‌بندی و نتیجه‌گیری](Skills/conclusion/SKILL.md) | [طرح آزمون](Skills/conclusion/tests/test-01.md) | [شواهد](Skills/conclusion/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/conclusion) |
 | ۰۹ | [ضمائم](Skills/appendices/SKILL.md) | [طرح آزمون](Skills/appendices/tests/test-01.md) | [شواهد](Skills/appendices/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/appendices) |
 
+## مهارت اصلی
+
+[مهارت اصلی نگارش و بازبینی مقاله](Skills/research-paper/SKILL.md) هر ۹ مهارت را با ورودی مشترک به کار می‌گیرد و سازگاری بخش‌های مقاله را بررسی می‌کند. [آزمون نگارش](Skills/research-paper/tests/test-01.md) مسیر ساخت یک مقالهٔ نمونه و [آزمون حذف یافته](Skills/research-paper/tests/test-02.md) تغییر بخش‌های وابسته پس از حذف یک یافته را بررسی می‌کنند.
+
 ## ساختار
 
 ```text
@@ -44,7 +48,8 @@ ResearchWritingSkills/
     ├── research-methodology/
     ├── results/
     ├── conclusion/
-    └── appendices/
+    ├── appendices/
+    └── research-paper/
 ```
 
 همهٔ پوشه‌های مهارت‌ها ساختار یکسانی دارند.
