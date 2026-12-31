@@ -6,17 +6,19 @@
 
 ## فهرست تحویل‌ها
 
-| تحویل | مهارت | آزمون | شواهد همان آزمون | لینک GitHub برای متن برخط |
+| تحویل | مهارت | آزمون‌ها | شواهد آزمون‌ها | لینک GitHub برای متن برخط |
 | --- | --- | --- | --- | --- |
-| ۰۱ | [عنوان](Skills/title/SKILL.md) | [طرح آزمون](Skills/title/tests/test-01.md) | [شواهد](Skills/title/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/title) |
-| ۰۲ | [کلیدواژه‌ها](Skills/keywords/SKILL.md) | [طرح آزمون](Skills/keywords/tests/test-01.md) | [شواهد](Skills/keywords/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/keywords) |
-| ۰۳ | [چکیده](Skills/abstract/SKILL.md) | [طرح آزمون](Skills/abstract/tests/test-01.md) | [شواهد](Skills/abstract/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/abstract) |
-| ۰۴ | [مقدمه](Skills/introduction/SKILL.md) | [طرح آزمون](Skills/introduction/tests/test-01.md) | [شواهد](Skills/introduction/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/introduction) |
-| ۰۵ | [مرور ادبیات](Skills/literature-review/SKILL.md) | [طرح آزمون](Skills/literature-review/tests/test-01.md) | [شواهد](Skills/literature-review/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/literature-review) |
-| ۰۶ | [روش پژوهش و متدولوژی](Skills/research-methodology/SKILL.md) | [طرح آزمون](Skills/research-methodology/tests/test-01.md) | [شواهد](Skills/research-methodology/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/research-methodology) |
-| ۰۷ | [نتایج](Skills/results/SKILL.md) | [طرح آزمون](Skills/results/tests/test-01.md) | [شواهد](Skills/results/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/results) |
-| ۰۸ | [جمع‌بندی و نتیجه‌گیری](Skills/conclusion/SKILL.md) | [طرح آزمون](Skills/conclusion/tests/test-01.md) | [شواهد](Skills/conclusion/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/conclusion) |
-| ۰۹ | [ضمائم](Skills/appendices/SKILL.md) | [طرح آزمون](Skills/appendices/tests/test-01.md) | [شواهد](Skills/appendices/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/appendices) |
+| ۰۱ | [عنوان](Skills/title/SKILL.md) | [۰۱](Skills/title/tests/test-01.md) · [۰۲](Skills/title/tests/test-02.md) | [۰۱](Skills/title/tests/evidence.md) · [۰۲](Skills/title/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/title) |
+| ۰۲ | [کلیدواژه‌ها](Skills/keywords/SKILL.md) | [۰۱](Skills/keywords/tests/test-01.md) · [۰۲](Skills/keywords/tests/test-02.md) | [۰۱](Skills/keywords/tests/evidence.md) · [۰۲: متن ورودی](Skills/keywords/tests/input-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/keywords) |
+| ۰۳ | [چکیده](Skills/abstract/SKILL.md) | [۰۱](Skills/abstract/tests/test-01.md) · [۰۲](Skills/abstract/tests/test-02.md) | [۰۱](Skills/abstract/tests/evidence.md) · [۰۲](Skills/abstract/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/abstract) |
+| ۰۴ | [مقدمه](Skills/introduction/SKILL.md) | [۰۱](Skills/introduction/tests/test-01.md) · [۰۲](Skills/introduction/tests/test-02.md) | [۰۱](Skills/introduction/tests/evidence.md) · [۰۲](Skills/introduction/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/introduction) |
+| ۰۵ | [مرور ادبیات](Skills/literature-review/SKILL.md) | [۰۱](Skills/literature-review/tests/test-01.md) | [۰۱](Skills/literature-review/tests/evidence.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/literature-review) |
+| ۰۶ | [روش پژوهش و متدولوژی](Skills/research-methodology/SKILL.md) | [۰۱](Skills/research-methodology/tests/test-01.md) · [۰۲](Skills/research-methodology/tests/test-02.md) | [۰۱](Skills/research-methodology/tests/evidence.md) · [۰۲](Skills/research-methodology/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/research-methodology) |
+| ۰۷ | [نتایج](Skills/results/SKILL.md) | [۰۱](Skills/results/tests/test-01.md) · [۰۲](Skills/results/tests/test-02.md) | [۰۱](Skills/results/tests/evidence.md) · [۰۲](Skills/results/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/results) |
+| ۰۸ | [جمع‌بندی و نتیجه‌گیری](Skills/conclusion/SKILL.md) | [۰۱](Skills/conclusion/tests/test-01.md) · [۰۲](Skills/conclusion/tests/test-02.md) | [۰۱](Skills/conclusion/tests/evidence.md) · [۰۲](Skills/conclusion/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/conclusion) |
+| ۰۹ | [ضمائم](Skills/appendices/SKILL.md) | [۰۱](Skills/appendices/tests/test-01.md) · [۰۲](Skills/appendices/tests/test-02.md) | [۰۱](Skills/appendices/tests/evidence.md) · [۰۲](Skills/appendices/tests/evidence-02.md) | [لینک مستقیم](https://github.com/shshahbazi/ResearchWritingSkills/tree/main/Skills/appendices) |
+
+آزمون‌های ۰۱ همان آزمون‌های پیشنهادی تمرین هستند. آزمون‌های ۰۲ را برای بررسی بیشتر عملکرد مهارت‌ها اضافه کرده‌ام. شرح و معیارهای هر آزمون در فایل مربوط به آن آمده است.
 
 ## مهارت اصلی
 
@@ -43,7 +45,10 @@ ResearchWritingSkills/
     │   ├── tests/
     │   │   ├── test-01.md
     │   │   ├── input-01.md
-    │   │   └── evidence.md
+    │   │   ├── evidence.md
+    │   │   ├── test-02.md
+    │   │   ├── input-02.md
+    │   │   └── evidence-02.md
     │   └── outputs/
     │       ├── run-01.md
     │       └── review-01.md
@@ -58,18 +63,18 @@ ResearchWritingSkills/
     └── research-paper/
 ```
 
-همهٔ پوشه‌های مهارت‌ها ساختار یکسانی دارند.
+هر پوشه شامل متن مهارت و پوشه‌های `tests` و `outputs` است. آزمون‌های موجود برای هر مهارت در جدول بالا مشخص شده‌اند.
 
-| فایل در هر مهارت | کاربرد |
+| فایل | کاربرد |
 | --- | --- |
 | `SKILL.md` | هدف، ورودی‌ها، خروجی، دستور اجرا و معیارهای کیفیت مهارت |
-| `tests/test-01.md` | شرح آزمون و ملاک‌های بررسی نتیجه |
-| `tests/input-01.md` | متن و اطلاعاتی که برای آزمون استفاده می‌شود |
-| `tests/evidence.md` | مثال، داده یا منبع مورد نیاز همان آزمون |
+| `tests/test-01.md` و `tests/test-02.md` | شرح آزمون، وضعیت و ملاک‌های بررسی نتیجه |
+| `tests/input-01.md` و `tests/input-02.md` | متن و اطلاعات ورودی هر آزمون |
+| `tests/evidence.md` و `tests/evidence-02.md` | شواهد مرجع و منابع برای بررسی آزمون‌های ۰۱ و ۰۲ |
 | `outputs/run-01.md` | نتیجهٔ اجرای آزمون |
 | `outputs/review-01.md` | بررسی نتیجه و اصلاحات لازم |
 
-شواهد هر آزمون در پوشهٔ همان مهارت قرار دارد. فایل PDF دو مقاله در پوشهٔ `references/` است.
+اطلاعات پژوهشی هر آزمون در متن ورودی یا فایل شواهد همان مهارت آمده است. برای اجرای آزمون، متن مهارت و ورودی مربوط استفاده می‌شود. فایل PDF دو مقاله در پوشهٔ `references/` است.
 
 ## منابع اصلیِ موجود در مخزن
 
